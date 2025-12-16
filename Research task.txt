@@ -1,0 +1,42 @@
+RESEARCH TASK – CLASS 3
+
+1) Difference between GET and POST methods:
+|-----------------------------------------------------------------------------------------------------------------|
+| Feature            | GET Method                                  | POST Method                                  |
+|--------------------|---------------------------------------------|----------------------------------------------|
+| Data Visibility    | Data is visible in the URL                  | Data is hidden in the request body           |
+| Security           | Less secure                                 | More secure                                  |
+| Data Size Limit    | Limited data size                           | Can send large amounts of data               |
+| Bookmarking        | Can be bookmarked                           | Cannot be bookmarked                         |
+| Usage Purpose      | Used to request or fetch data               | Used to submit or send data                  |
+
+--------------------------------------------------
+
+2) What is a favicon and how to add it?
+
+A favicon is a small icon displayed in the browser tab next to the website title.
+
+To add a favicon:
+- Create an icon file (favicon.ico or favicon.png).
+- Place it inside your project folder.
+- Add this code inside the <head> tag:
+
+<link rel="icon" href="favicon.ico" type="image/x-icon">
+
+--------------------------------------------------
+
+3) Five HTML5 features not available in older HTML:
+
+1. Semantic elements (header, footer, section, article)
+2. Audio and video tags
+3. Local storage and session storage
+4. Canvas for drawing graphics
+5. New form input types (email, date, range)
+
+--------------------------------------------------
+
+4) What is responsive web design?
+
+Responsive Web Design is a technique that makes web pages adapt to different screen sizes.
+It uses flexible layouts, images, and CSS media queries to ensure the website looks good on
+mobile, tablet, and desktop devices.
